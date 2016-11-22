@@ -14,13 +14,7 @@ Les cubes sont stockés dans un dictionnaire, les modifications du joueur et les
 Ces échanges ne sont pas contrôlés, vérifiés.
 
 ## Blender Game Engine
-Les scripts python dans le Game Engine doivent se terminés à chaque frame. Pas de run_forever !!
-
-Donc pas de robots IRC ou de TCP_server.
-
-Seulement un client. Ce client communique à chaque frame (envoi, réception) avec un script externe (lol.py) qui lui n'a pas de contrainte et qui comprend entre autre un serveur TCP et un robot IRC. 
-
-Petite contrainte: il faut tuer ce script à la fermeture de Blender ou du blenderplayer.
+Les threads dans le Game Engine marchent. Mais ils continuent à tourner après avoir quitter le jeu. Il ne faut lancer le jeu qu'avec le blenderplayer.
 
 ### Les attributs de bge.logic sont conservés pendant toutes la durée du jeu.
 
