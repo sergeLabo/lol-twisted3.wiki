@@ -11,10 +11,12 @@ Le serveur met à jour sa base de donnée: elle est téléchargée par les joueu
 ### Joueur
 Les cubes sont stockés dans un dictionnaire, les modifications du joueur et les modifications venant de l'IRC mettent à jour ce dictionnaire.
 
-Ces échanges ne sont pas contrôlés, vérifiés.
+Ces échanges ne sont pas sécurisés. Le message doit respecter un format particulier pour définir un point.
 
 ## Blender Game Engine
 Les threads dans le Game Engine marchent. Mais ils continuent à tourner après avoir quitter le jeu. Il ne faut lancer le jeu qu'avec le blenderplayer.
+
+Voir mpff qui n'a pas permit d'avoir un thread TCP rapide à 60 fps.
 
 ### Les attributs de bge.logic sont conservés pendant toutes la durée du jeu.
 
