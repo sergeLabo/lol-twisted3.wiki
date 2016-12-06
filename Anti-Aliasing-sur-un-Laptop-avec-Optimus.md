@@ -38,13 +38,4 @@ Pas d'AA !! La carte Nvidia ne prends pas en charge l'AA avec bumblebee
     pierre@PC01:~$ export FSAA_MODE=7
     pierre@PC01:~$ primusrun blender
     ...
-    /build/blender-5_gB1L/blender-.b+dfsg0/intern/ghost/intern/GHOST_WindowX11.cpp:253: oversampling requested 16 but using 8 samples
-    ...
-
-La valeur
-
-    oversampling requested 16 but using 8 samples
-
-vient de blender. Avec:
-* AA Samples = 8x
 il n'y a plus d'erreur !
